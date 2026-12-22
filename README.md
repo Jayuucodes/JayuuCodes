@@ -24,4 +24,12 @@
 - GitHub: JayuuCodes
 
 ---
+
+### 💻 Languages & Tools
+
+![C](https://img.shields.io/badge/C-blue?style=for-the-badge&logo=c)
+![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=openjdk)
+![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)
+
+
 ⭐ Thanks for visiting my profile!
