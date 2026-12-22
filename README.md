@@ -11,6 +11,7 @@
 ### 💻 Technical Skills
 - C
 - Java
+- DSA
 - Object-Oriented Programming (OOP)
 - Git & GitHub (Learning)
 
